@@ -1,0 +1,7 @@
+customtkinter
+faster-whisper
+soundcard
+numpy
+deep-translator
+pyinstaller
+requests

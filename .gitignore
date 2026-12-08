@@ -1,0 +1,12 @@
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Your own call script (keep it private)
+replies.json
+
+# Secrets
+.env
